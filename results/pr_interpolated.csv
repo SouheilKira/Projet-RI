@@ -1,0 +1,133 @@
+model,recall,precision
+Vector Space (cosine),0.000000,0.960926
+Vector Space (cosine),0.100000,0.882499
+Vector Space (cosine),0.200000,0.795961
+Vector Space (cosine),0.300000,0.709374
+Vector Space (cosine),0.400000,0.623069
+Vector Space (cosine),0.500000,0.512741
+Vector Space (cosine),0.600000,0.436079
+Vector Space (cosine),0.700000,0.347839
+Vector Space (cosine),0.800000,0.278679
+Vector Space (cosine),0.900000,0.194743
+Vector Space (cosine),1.000000,0.101355
+LSI (k=100),0.000000,0.960000
+LSI (k=100),0.100000,0.918869
+LSI (k=100),0.200000,0.888757
+LSI (k=100),0.300000,0.863628
+LSI (k=100),0.400000,0.781136
+LSI (k=100),0.500000,0.717928
+LSI (k=100),0.600000,0.649303
+LSI (k=100),0.700000,0.540848
+LSI (k=100),0.800000,0.448471
+LSI (k=100),0.900000,0.277942
+LSI (k=100),1.000000,0.108878
+BIR (without relevance),0.000000,0.860412
+BIR (without relevance),0.100000,0.793848
+BIR (without relevance),0.200000,0.756380
+BIR (without relevance),0.300000,0.689891
+BIR (without relevance),0.400000,0.614316
+BIR (without relevance),0.500000,0.468148
+BIR (without relevance),0.600000,0.377392
+BIR (without relevance),0.700000,0.325348
+BIR (without relevance),0.800000,0.270060
+BIR (without relevance),0.900000,0.178013
+BIR (without relevance),1.000000,0.094326
+BIR (with relevance),0.000000,0.939365
+BIR (with relevance),0.100000,0.907421
+BIR (with relevance),0.200000,0.873888
+BIR (with relevance),0.300000,0.843517
+BIR (with relevance),0.400000,0.801580
+BIR (with relevance),0.500000,0.722809
+BIR (with relevance),0.600000,0.639207
+BIR (with relevance),0.700000,0.557277
+BIR (with relevance),0.800000,0.445735
+BIR (with relevance),0.900000,0.281444
+BIR (with relevance),1.000000,0.145064
+Extended BIR (without relevance),0.000000,0.883193
+Extended BIR (without relevance),0.100000,0.827274
+Extended BIR (without relevance),0.200000,0.759537
+Extended BIR (without relevance),0.300000,0.686371
+Extended BIR (without relevance),0.400000,0.632051
+Extended BIR (without relevance),0.500000,0.552777
+Extended BIR (without relevance),0.600000,0.449500
+Extended BIR (without relevance),0.700000,0.403041
+Extended BIR (without relevance),0.800000,0.324403
+Extended BIR (without relevance),0.900000,0.207153
+Extended BIR (without relevance),1.000000,0.096627
+Extended BIR (with relevance),0.000000,0.968315
+Extended BIR (with relevance),0.100000,0.912941
+Extended BIR (with relevance),0.200000,0.859793
+Extended BIR (with relevance),0.300000,0.795969
+Extended BIR (with relevance),0.400000,0.751462
+Extended BIR (with relevance),0.500000,0.670750
+Extended BIR (with relevance),0.600000,0.610400
+Extended BIR (with relevance),0.700000,0.548791
+Extended BIR (with relevance),0.800000,0.452859
+Extended BIR (with relevance),0.900000,0.275091
+Extended BIR (with relevance),1.000000,0.150906
+"BM25 (k1=1.2, b=0.75)",0.000000,0.931402
+"BM25 (k1=1.2, b=0.75)",0.100000,0.875291
+"BM25 (k1=1.2, b=0.75)",0.200000,0.756464
+"BM25 (k1=1.2, b=0.75)",0.300000,0.729214
+"BM25 (k1=1.2, b=0.75)",0.400000,0.674023
+"BM25 (k1=1.2, b=0.75)",0.500000,0.582718
+"BM25 (k1=1.2, b=0.75)",0.600000,0.461585
+"BM25 (k1=1.2, b=0.75)",0.700000,0.392741
+"BM25 (k1=1.2, b=0.75)",0.800000,0.320261
+"BM25 (k1=1.2, b=0.75)",0.900000,0.219206
+"BM25 (k1=1.2, b=0.75)",1.000000,0.102663
+LM - MLE,0.000000,0.100000
+LM - MLE,0.100000,0.033333
+LM - MLE,0.200000,0.030000
+LM - MLE,0.300000,0.028889
+LM - MLE,0.400000,0.000000
+LM - MLE,0.500000,0.000000
+LM - MLE,0.600000,0.000000
+LM - MLE,0.700000,0.000000
+LM - MLE,0.800000,0.000000
+LM - MLE,0.900000,0.000000
+LM - MLE,1.000000,0.000000
+LM - Add-1 (Laplace),0.000000,0.867619
+LM - Add-1 (Laplace),0.100000,0.794563
+LM - Add-1 (Laplace),0.200000,0.728662
+LM - Add-1 (Laplace),0.300000,0.649777
+LM - Add-1 (Laplace),0.400000,0.507755
+LM - Add-1 (Laplace),0.500000,0.417512
+LM - Add-1 (Laplace),0.600000,0.356961
+LM - Add-1 (Laplace),0.700000,0.300868
+LM - Add-1 (Laplace),0.800000,0.241765
+LM - Add-1 (Laplace),0.900000,0.169731
+LM - Add-1 (Laplace),1.000000,0.082916
+LM - Jelinek-Mercer (λ=0.2),0.000000,0.907839
+LM - Jelinek-Mercer (λ=0.2),0.100000,0.816295
+LM - Jelinek-Mercer (λ=0.2),0.200000,0.742172
+LM - Jelinek-Mercer (λ=0.2),0.300000,0.682954
+LM - Jelinek-Mercer (λ=0.2),0.400000,0.621053
+LM - Jelinek-Mercer (λ=0.2),0.500000,0.491266
+LM - Jelinek-Mercer (λ=0.2),0.600000,0.413545
+LM - Jelinek-Mercer (λ=0.2),0.700000,0.349336
+LM - Jelinek-Mercer (λ=0.2),0.800000,0.276740
+LM - Jelinek-Mercer (λ=0.2),0.900000,0.191304
+LM - Jelinek-Mercer (λ=0.2),1.000000,0.086575
+LM - Dirichlet,0.000000,0.914493
+LM - Dirichlet,0.100000,0.818929
+LM - Dirichlet,0.200000,0.697884
+LM - Dirichlet,0.300000,0.612107
+LM - Dirichlet,0.400000,0.544257
+LM - Dirichlet,0.500000,0.430229
+LM - Dirichlet,0.600000,0.342061
+LM - Dirichlet,0.700000,0.287465
+LM - Dirichlet,0.800000,0.223253
+LM - Dirichlet,0.900000,0.120798
+LM - Dirichlet,1.000000,0.044333
+LTR - Random Forest (pointwise),0.000000,0.934769
+LTR - Random Forest (pointwise),0.100000,0.899769
+LTR - Random Forest (pointwise),0.200000,0.854728
+LTR - Random Forest (pointwise),0.300000,0.825082
+LTR - Random Forest (pointwise),0.400000,0.786227
+LTR - Random Forest (pointwise),0.500000,0.726978
+LTR - Random Forest (pointwise),0.600000,0.647552
+LTR - Random Forest (pointwise),0.700000,0.559390
+LTR - Random Forest (pointwise),0.800000,0.459520
+LTR - Random Forest (pointwise),0.900000,0.309241
+LTR - Random Forest (pointwise),1.000000,0.151788

@@ -1,0 +1,12 @@
+{
+  "documents": 1033,
+  "vocabulary_size": 9996,
+  "postings": 65747,
+  "tokens": 96191,
+  "average_document_length": 93.11810261374637,
+  "queries": 30,
+  "judgments": 696,
+  "relevant_per_query_min": 9,
+  "relevant_per_query_mean": 23.2,
+  "relevant_per_query_max": 39
+}

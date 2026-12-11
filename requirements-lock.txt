@@ -1,0 +1,11 @@
+# Exact versions that produced results/, report/figures/ and report/screenshots/
+# (Python 3.10.20).  Use this file if your numbers must match to the last digit.
+altair==6.2.2
+matplotlib==3.10.9
+nltk==3.10.4
+numpy==2.2.6
+pandas==2.3.3
+pytest==9.2.0
+scikit-learn==1.7.2
+scipy==1.15.3
+streamlit==1.65.0

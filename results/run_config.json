@@ -1,0 +1,48 @@
+{
+  "python": "3.10.20",
+  "packages": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "nltk": "3.10.4"
+  },
+  "parameters": {
+    "TOKEN_REGEX": "(?:[A-Za-z]\\.)+|[A-Za-z]+[\\-@]\\d+(?:\\.\\d+)?|\\d+(?:[\\.\\,\\-]\\d+)*%?|[A-Za-z]+",
+    "LSI_K": 100,
+    "BM25_K1": 1.2,
+    "BM25_B": 0.75,
+    "JM_LAMBDA": 0.2,
+    "DIRICHLET_MU_FACTOR": 0.3,
+    "RETRIEVED_CUTOFF": 20,
+    "NDCG_CUTOFF": 20,
+    "DCG_DISCOUNT": "log2(i+1)",
+    "GAIN_BASELINE": "vsm",
+    "GAIN_QUERY_IDS": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "TIE_BREAK_SEED": 42,
+    "LTR_FOLDS": 5,
+    "LTR_SEED": 42,
+    "LTR_FOREST_PARAMS": {
+      "n_estimators": 300,
+      "min_samples_leaf": 5,
+      "max_features": "sqrt"
+    },
+    "DIRICHLET_MU": 27.935430784123913
+  },
+  "data_sha256": {
+    "MED.ALL": "ff214f631a2720d192b856c79adec6a89b45553fdbbc40cca81209338b38a3bd",
+    "MED.QRY": "220aeffdd9970903e669c0c2e94f5a80cf800bd97faacec82ee1e5649eb416ad",
+    "MED.REL": "aef5ac922c08d5711ffd525985e03cda4272694e35f646deab90177f329ff575"
+  }
+}

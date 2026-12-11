@@ -1,0 +1,13 @@
+Model,Mean nDCG@20 (I1-I10),Gain over Vector Space (cosine) (%)
+Vector Space (cosine),0.656959,0.000000
+LSI (k=100),0.756886,15.210548
+BIR (without relevance),0.556096,-15.352915
+BIR (with relevance),0.692732,5.445313
+Extended BIR (without relevance),0.584531,-11.024689
+Extended BIR (with relevance),0.694517,5.716917
+"BM25 (k1=1.2, b=0.75)",0.642774,-2.159126
+LM - MLE,0.014204,-97.837915
+LM - Add-1 (Laplace),0.621341,-5.421570
+LM - Jelinek-Mercer (λ=0.2),0.631133,-3.931157
+LM - Dirichlet,0.609151,-7.277161
+LTR - Random Forest (pointwise),0.709970,8.069251

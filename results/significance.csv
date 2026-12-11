@@ -1,0 +1,12 @@
+Model,reference,map_difference,queries_better,queries_worse,t_test_p,wilcoxon_p
+Vector Space (cosine),LSI (k=100),-0.130479,7,23,3.00758e-05,3.04952e-05
+BIR (without relevance),LSI (k=100),-0.170072,6,24,2.38772e-06,3.79048e-06
+BIR (with relevance),LSI (k=100),-0.000656208,15,15,0.98147,0.761065
+Extended BIR (without relevance),LSI (k=100),-0.136474,5,25,9.41001e-05,0.000169897
+Extended BIR (with relevance),LSI (k=100),-0.0209219,16,14,0.476808,0.855272
+"BM25 (k1=1.2, b=0.75)",LSI (k=100),-0.10512,10,20,0.000570979,0.00087182
+LM - MLE,LSI (k=100),-0.630937,0,30,2.01512e-18,1.86265e-09
+LM - Add-1 (Laplace),LSI (k=100),-0.192218,4,26,5.56132e-07,1.63913e-07
+LM - Jelinek-Mercer (λ=0.2),LSI (k=100),-0.143902,6,24,9.80159e-05,0.000123337
+LM - Dirichlet,LSI (k=100),-0.19822,5,25,2.06214e-06,1.41934e-06
+LTR - Random Forest (pointwise),LSI (k=100),-0.00142215,15,15,0.914577,0.919297
